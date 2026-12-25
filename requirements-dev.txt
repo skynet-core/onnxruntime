@@ -4,7 +4,7 @@ flatbuffers
 jinja2
 markupsafe
 numpy
-onnx>=1.21.0
+onnx>=1.24.0
 onnxmltools
 packaging
 pandas
